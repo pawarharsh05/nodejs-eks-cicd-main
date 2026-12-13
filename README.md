@@ -12,7 +12,7 @@ An Amazon EKS deployment example for a containerized Express service. GitHub Act
 
 ## CI/CD workflow
 
-On pushes to `main`, `.github/workflows/cicd.yml`:
+Manually dispatch `.github/workflows/cicd.yml` from the Actions tab when you intentionally want to deploy this observability variant:
 
 1. Checks out the source.
 2. Assumes the configured AWS IAM role using GitHub OIDC.
