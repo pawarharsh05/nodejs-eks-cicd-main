@@ -2,16 +2,6 @@ name: Node.js EKS CI/CD
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - '.dockerignore'
-      - 'Dockerfile'
-      - 'package.json'
-      - 'package-lock.json'
-      - 'src/**'
-      - 'helm/**'
 
 permissions:
   id-token: write
